@@ -19,7 +19,7 @@ Support email and developer-account login on both stores: `developer@cornelius.t
 
 | Store | Status | Listing URL |
 |---|---|---|
-| Chrome Web Store | Submitted 2026-11-14, in review | (TBD after approval) |
+| Chrome Web Store | Published, public (version 0.1.0, confirmed 2026-11-29) | (TBD) |
 | Microsoft Edge Add-ons | Not yet submitted, deferred | (TBD after submission) |
 | GitHub (unpacked load) | Available | https://github.com/cornelius/web-ingest |
 
@@ -157,4 +157,4 @@ The account needs 2-Step Verification before it can publish.
 
 ## Open questions / rejection-recovery notes
 
-None yet (pre-submission to either store). Record any reviewer feedback or rejection reasons here as they arrive, so the next iteration of either listing carries the full context. Per-store sub-sections may be added as needed.
+None yet. Chrome passed review without feedback; Edge is not yet submitted. Record any reviewer feedback or rejection reasons here as they arrive, so the next iteration of either listing carries the full context. Per-store sub-sections may be added as needed.

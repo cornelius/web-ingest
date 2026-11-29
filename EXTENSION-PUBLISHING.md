@@ -19,7 +19,7 @@ Support email and developer-account login on both stores: `developer@cornelius.t
 
 | Store | Status | Listing URL |
 |---|---|---|
-| Chrome Web Store | Published, public (version 0.1.0, confirmed 2026-11-29) | (TBD) |
+| Chrome Web Store | Published, public (version 0.1.0, confirmed 2026-11-29) | https://chromewebstore.google.com/detail/web-ingest/ehjindnfpjfphgbdfaagmangbeoijfkk |
 | Microsoft Edge Add-ons | Not yet submitted, deferred | (TBD after submission) |
 | GitHub (unpacked load) | Available | https://github.com/cornelius/web-ingest |
 

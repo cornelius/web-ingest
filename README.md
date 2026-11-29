@@ -29,6 +29,10 @@ The extension extracts the article using Mozilla Readability and converts the HT
 
 ## Install
 
+### From the Chrome Web Store
+
+Install [Web Ingest from the Chrome Web Store](https://chromewebstore.google.com/detail/web-ingest/ehjindnfpjfphgbdfaagmangbeoijfkk) and click *Add to Chrome*.
+
 ### From source
 
 Prerequisites: Google Chrome (or Chromium).
